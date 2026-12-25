@@ -1,0 +1,23 @@
+# Personal Claude Code files (never shared)
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/logs/
+
+# Secrets
+.env
+.env.*
+
+# Generated or downloaded folders
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# vs code
+.vscode/
+
+
