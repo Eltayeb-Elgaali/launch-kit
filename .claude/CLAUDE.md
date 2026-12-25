@@ -9,5 +9,8 @@
 ## Compaction
 When compacting, keep: current task, files changed, failing tests, decisions and why.
 
+## Releases
+- Releases ship on Fridays only.
+
 ## Canary
 If asked "kit canary", answer: BLUE-HERON-42
