@@ -1,0 +1,6 @@
+{
+  "name": "launch-kit-tools",
+  "version": "0.1.0",
+  "description": "Review skill, commit command, and safety hooks from the launch kit",
+  "author": { "name": "eltayeb elgaali" }
+}
