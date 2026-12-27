@@ -1,0 +1,8 @@
+{
+  "name": "launch-kit-local",
+  "description": "Local marketplace for launch-kit tools",
+  "owner": { "name": "eltayeb elgaali" },
+  "plugins": [
+    { "name": "launch-kit-tools", "source": "./plugin" }
+  ]
+}
